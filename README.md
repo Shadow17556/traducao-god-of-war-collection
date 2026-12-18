@@ -7,6 +7,7 @@ Legendas externas em português brasileiro para as cenas do port VitaRT de **God
 - `pt-BR/gow1/` e `pt-BR/gow2/`: arquivos SRT com timecodes alinhados às cenas.
 - `pt-BR-ass/`: versão ASS estilizada, centralizada, branca com contorno e sombra para boa leitura.
 - `tools/srt_to_ass.py`: gera novamente os ASS e permite ajustar o tamanho da fonte.
+- `dist/God of War Collection Legendas.exe`: overlay para exibir as legendas por cima do jogo.
 
 Para mudar o tamanho na versão ASS, execute na pasta do projeto:
 
@@ -14,11 +15,23 @@ Para mudar o tamanho na versão ASS, execute na pasta do projeto:
 python tools/srt_to_ass.py --font-size 52
 ```
 
-Aceita valores de 20 a 80; o padrão é 46. Isso muda os arquivos ASS externos. **Não cria um controle no menu do jogo.**
+Aceita valores de 20 a 80; o padrão é 46.
 
-## Compatibilidade com o jogo
+## Usar o overlay
 
-O executável VitaRT v0.2.0 instalado não carrega arquivos `.srt` ou `.ass` como legendas de vídeo. Portanto, este pacote ainda não exibe legendas nas cutscenes dentro do jogo. Um controle de tamanho em **Options** exigiria alteração e recompilação do runtime VitaRT, incluindo um renderizador de legendas e a ligação do controle do menu a esse renderizador. O código-fonte do runtime não está incluído na instalação local, então não adicionei um botão sem efeito.
+1. Abra `God of War Collection Legendas.exe`.
+2. Selecione a pasta principal do jogo já instalado.
+3. Clique em **Iniciar monitoramento automático** e deixe o app aberto enquanto joga.
+
+O app monitora os arquivos `.bk2` usados pelo processo do jogo e mostra a legenda correspondente numa janela transparente por cima do jogo. O tamanho é ajustável no app e pelos atalhos `Ctrl+Alt+PageUp/PageDown`; `Sync (s)` adianta ou atrasa a legenda. O modo manual permite escolher uma cena e iniciar o relógio no começo dela caso a detecção automática não reconheça o vídeo. O overlay exige que o jogo esteja em primeiro plano e em modo janela sem bordas ou janela.
+
+O overlay não altera os arquivos do jogo e não instala o texto dentro do VitaRT. Por isso, o controle de tamanho fica no app/atalhos e não no menu **Options** do jogo. A detecção automática foi validada com um processo de jogo simulado que abriu um `.bk2`; ainda precisa ser conferida durante uma cutscene real na instalação do seu amigo. Se não detectar, use o modo manual e ajuste o sincronismo.
+
+Para recompilar o app no Windows, com o compilador C# do .NET Framework disponível, execute:
+
+```powershell
+python tools/gow_overlay/build_overlay.py
+```
 
 O pacote oficial de vídeos HD não está incluído nem é necessário para preparar estas legendas. Nenhum jogo, PKG, vídeo ou dado extraído do jogo acompanha este repositório.
 
