@@ -23,9 +23,9 @@ Aceita valores de 20 a 80; o padrão é 46.
 2. Selecione a pasta principal do jogo já instalado.
 3. Clique em **Iniciar monitoramento automático** e deixe o app aberto enquanto joga.
 
-O app monitora os arquivos `.bk2` usados pelo processo do jogo e mostra a legenda correspondente numa janela transparente por cima do jogo. O tamanho é ajustável no app e pelos atalhos `Ctrl+Alt+PageUp/PageDown`; `Sync (s)` adianta ou atrasa a legenda. O modo manual permite escolher uma cena e iniciar o relógio no começo dela caso a detecção automática não reconheça o vídeo. O overlay exige que o jogo esteja em primeiro plano e em modo janela sem bordas ou janela.
+O app monitora os arquivos `.bk2` usados pelo processo do jogo e mostra a legenda correspondente numa janela transparente por cima do jogo. O tamanho é ajustável no app e pelos atalhos `Ctrl+Alt+PageUp/PageDown`; `Sync (s)` adianta ou atrasa a legenda. O modo manual permite escolher uma cena e iniciar o relógio no começo dela caso a detecção automática não reconheça o vídeo. O overlay exige que o jogo esteja em primeiro plano e em modo janela sem bordas ou janela. Com o jogo em foco, `Ctrl+Alt+Home` inicia ou zera a cena manual selecionada e `Ctrl+Alt+End` para o modo manual.
 
-O overlay não altera os arquivos do jogo e não instala o texto dentro do VitaRT. Por isso, o controle de tamanho fica no app/atalhos e não no menu **Options** do jogo. A detecção automática foi validada com um processo de jogo simulado que abriu um `.bk2`; ainda precisa ser conferida durante uma cutscene real na instalação do seu amigo. Se não detectar, use o modo manual e ajuste o sincronismo.
+O overlay não altera os arquivos do jogo e não instala o texto dentro do VitaRT. Por isso, o controle de tamanho fica no app/atalhos e não no menu **Options** do jogo. A detecção automática foi validada com um processo de jogo simulado que abriu um `.bk2`; a busca confirma o arquivo encontrado e repete a detecção se a cena mudar durante a consulta. Ainda precisa ser conferida durante uma cutscene real na instalação do seu amigo. Se não detectar, use o modo manual e ajuste o sincronismo.
 
 Para recompilar o app no Windows, com o compilador C# do .NET Framework disponível, execute:
 

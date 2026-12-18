@@ -85,26 +85,47 @@ namespace GowLegendas
                 if (currentPid != 0) { current.ProcessId = currentPid; return current; }
             }
 
-            List<Movie> candidates = movies;
-            List<int> rootPids = RestartManager.ProcessIdsUsingFiles(candidates.Select(m => m.Path).ToArray());
-            int gamePid = rootPids.FirstOrDefault(IsGameProcess);
-            if (gamePid == 0) return null;
-
-            while (candidates.Count > 1)
+            // Binary narrowing is only an optimization. A cutscene can change while
+            // Restart Manager answers successive queries, so confirm the leaf and
+            // retry from a fresh snapshot before reporting no detection.
+            for (int attempt = 0; attempt < 2; attempt++)
             {
-                int middle = candidates.Count / 2;
-                List<Movie> left = candidates.Take(middle).ToList();
-                int leftPid = RestartManager.ProcessIdsUsingFiles(left.Select(m => m.Path).ToArray()).FirstOrDefault(IsGameProcess);
-                if (leftPid != 0)
+                List<Movie> candidates = movies;
+                if (PreferredGamePid(RestartManager.ProcessIdsUsingFiles(candidates.Select(m => m.Path).ToArray())) == 0) return null;
+                while (candidates.Count > 1)
                 {
-                    candidates = left;
-                    gamePid = leftPid;
+                    int middle = candidates.Count / 2;
+                    List<Movie> left = candidates.Take(middle).ToList();
+                    if (PreferredGamePid(RestartManager.ProcessIdsUsingFiles(left.Select(m => m.Path).ToArray())) != 0)
+                    {
+                        candidates = left;
+                    }
+                    else candidates = candidates.Skip(middle).ToList();
                 }
-                else candidates = candidates.Skip(middle).ToList();
+                Movie leaf = candidates[0];
+                int exactPid = PreferredGamePid(RestartManager.ProcessIdsUsingFiles(new string[] { leaf.Path }));
+                if (exactPid != 0) { leaf.ProcessId = exactPid; return leaf; }
             }
-            candidates[0].ProcessId = gamePid;
-            return candidates[0];
+            return null;
         }
+
+        private int PreferredGamePid(IEnumerable<int> pids)
+        {
+            int foregroundPid = 0;
+            IntPtr foreground = GetForegroundWindow();
+            if (foreground != IntPtr.Zero) GetWindowThreadProcessId(foreground, out foregroundPid);
+            int first = 0;
+            foreach (int pid in pids)
+            {
+                if (!IsGameProcess(pid)) continue;
+                if (pid == foregroundPid) return pid;
+                if (first == 0) first = pid;
+            }
+            return first;
+        }
+
+        [DllImport("user32.dll")] private static extern IntPtr GetForegroundWindow();
+        [DllImport("user32.dll")] private static extern uint GetWindowThreadProcessId(IntPtr hwnd, out int processId);
 
         public int FindGameProcessId()
         {
@@ -127,8 +148,8 @@ namespace GowLegendas
             try
             {
                 process = Process.GetProcessById(pid);
-                if (String.Equals(process.ProcessName, "God of War Collection", StringComparison.OrdinalIgnoreCase)) return true;
-                if (!String.Equals(process.ProcessName, "vitart", StringComparison.OrdinalIgnoreCase)) return false;
+                if (!String.Equals(process.ProcessName, "God of War Collection", StringComparison.OrdinalIgnoreCase) &&
+                    !String.Equals(process.ProcessName, "vitart", StringComparison.OrdinalIgnoreCase)) return false;
                 string image = process.MainModule.FileName;
                 return image.StartsWith(root + Path.DirectorySeparatorChar, StringComparison.OrdinalIgnoreCase);
             }
@@ -305,10 +326,19 @@ namespace GowLegendas
             g.SmoothingMode = SmoothingMode.AntiAlias;
             float scale = Math.Max(0.75f, Math.Min(1.65f, ClientSize.Height / 1080f));
             float em = fontSize * scale;
-            int lineCount = caption.Split(new string[] { Environment.NewLine }, StringSplitOptions.None).Length;
-            float panelHeight = Math.Max(em * 1.8f, (lineCount + 0.5f) * em * 1.25f + 28 * scale);
             float panelWidth = ClientSize.Width * 0.86f;
             float x = (ClientSize.Width - panelWidth) / 2f;
+            float innerWidth = panelWidth - 48 * scale;
+            float measuredHeight;
+            using (Font measureFont = new Font("Arial", em, FontStyle.Bold, GraphicsUnit.Pixel))
+            using (StringFormat measureFormat = new StringFormat())
+            {
+                measureFormat.Alignment = StringAlignment.Center;
+                measureFormat.LineAlignment = StringAlignment.Center;
+                measureFormat.Trimming = StringTrimming.Word;
+                measuredHeight = g.MeasureString(caption, measureFont, (int)innerWidth, measureFormat).Height;
+            }
+            float panelHeight = Math.Max(em * 1.8f, measuredHeight + 26 * scale);
             float y = ClientSize.Height - panelHeight - 48 * scale;
             RectangleF panel = new RectangleF(x, y, panelWidth, panelHeight);
             using (GraphicsPath bg = RoundedRect(panel, 16 * scale))
@@ -354,6 +384,7 @@ namespace GowLegendas
         private readonly Button browse = new Button();
         private readonly Button monitor = new Button();
         private readonly Button manualStart = new Button();
+        private readonly Button manualStop = new Button();
         private readonly ComboBox scenes = new ComboBox();
         private readonly NumericUpDown size = new NumericUpDown();
         private readonly NumericUpDown delay = new NumericUpDown();
@@ -373,6 +404,8 @@ namespace GowLegendas
         private string configPath = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "GowLegendas", "settings.ini");
         private const int HotkeyUp = 201;
         private const int HotkeyDown = 202;
+        private const int HotkeyManualStart = 203;
+        private const int HotkeyManualStop = 204;
 
         [DllImport("user32.dll")] private static extern IntPtr GetForegroundWindow();
         [DllImport("user32.dll")] private static extern uint GetWindowThreadProcessId(IntPtr hwnd, out uint processId);
@@ -393,7 +426,9 @@ namespace GowLegendas
             LoadConfig();
             timer.Interval = 250;
             timer.Tick += delegate { TickMonitor(); };
-            FormClosing += delegate { timer.Stop(); SaveConfig(); overlay.Close(); UnregisterHotKey(Handle, HotkeyUp); UnregisterHotKey(Handle, HotkeyDown); };
+            FormClosing += delegate { timer.Stop(); SaveConfig(); overlay.Close();
+                UnregisterHotKey(Handle, HotkeyUp); UnregisterHotKey(Handle, HotkeyDown);
+                UnregisterHotKey(Handle, HotkeyManualStart); UnregisterHotKey(Handle, HotkeyManualStop); };
         }
 
         private void BuildUi()
@@ -411,11 +446,12 @@ namespace GowLegendas
             delay.SetBounds(582, 82, 84, 30); delay.ValueChanged += delegate { SaveConfig(); };
             var manualLabel = new Label { Text = "Cena manual (use se a detecção automática não reconhecer o vídeo)", Left = 16, Top = 128, Width = 520 };
             scenes.DropDownStyle = ComboBoxStyle.DropDownList; scenes.SetBounds(16, 151, 440, 28);
-            manualStart.Text = "Iniciar / zerar"; manualStart.SetBounds(466, 150, 200, 30); manualStart.Click += ManualStart_Click;
+            manualStart.Text = "Iniciar / zerar"; manualStart.SetBounds(466, 150, 112, 30); manualStart.Click += ManualStart_Click;
+            manualStop.Text = "Parar manual"; manualStop.SetBounds(584, 150, 82, 30); manualStop.Click += delegate { StopManual(); };
             status.SetBounds(16, 197, 650, 50); status.Text = "Escolha a pasta instalada e inicie. O overlay é exibido sobre o jogo em janela sem bordas.";
-            var hotkeyLabel = new Label { Text = "Atalho durante o jogo: Ctrl+Alt+PageUp/PageDown ajustam o tamanho.", Left = 16, Top = 252, Width = 650 };
+            var hotkeyLabel = new Label { Text = "Atalhos: Ctrl+Alt+PageUp/PageDown tamanho; Home inicia/zera cena manual; End para.", Left = 16, Top = 252, Width = 650 };
             Controls.AddRange(new Control[] { pathLabel, rootBox, browse, monitor, sizeLabel, size, px, delayLabel, delay,
-                manualLabel, scenes, manualStart, status, hotkeyLabel });
+                manualLabel, scenes, manualStart, manualStop, status, hotkeyLabel });
         }
 
         protected override void OnShown(EventArgs e)
@@ -423,6 +459,8 @@ namespace GowLegendas
             base.OnShown(e);
             RegisterHotKey(Handle, HotkeyUp, 0x0002 | 0x0001, 0x21); // Ctrl+Alt+PageUp
             RegisterHotKey(Handle, HotkeyDown, 0x0002 | 0x0001, 0x22); // Ctrl+Alt+PageDown
+            RegisterHotKey(Handle, HotkeyManualStart, 0x0002 | 0x0001, 0x24); // Ctrl+Alt+Home
+            RegisterHotKey(Handle, HotkeyManualStop, 0x0002 | 0x0001, 0x23); // Ctrl+Alt+End
         }
 
         protected override void WndProc(ref Message m)
@@ -432,6 +470,8 @@ namespace GowLegendas
                 int id = m.WParam.ToInt32();
                 if (id == HotkeyUp && size.Value < size.Maximum) size.Value += 1;
                 if (id == HotkeyDown && size.Value > size.Minimum) size.Value -= 1;
+                if (id == HotkeyManualStart) ManualStart_Click(this, EventArgs.Empty);
+                if (id == HotkeyManualStop) StopManual();
             }
             base.WndProc(ref m);
         }
@@ -480,6 +520,7 @@ namespace GowLegendas
         {
             Movie selected = scenes.SelectedItem as Movie;
             if (selected == null || scanner == null) { status.Text = "Inicie o monitoramento e selecione uma cena."; return; }
+            monitorGeneration++;
             activeMovie = selected;
             manualMode = true;
             activePid = scanner.FindGameProcessId();
@@ -488,10 +529,20 @@ namespace GowLegendas
             status.Text = "Legenda manual iniciada: " + selected.Label + ". A janela do jogo precisa estar em primeiro plano.";
         }
 
+        private void StopManual()
+        {
+            if (!manualMode) return;
+            monitorGeneration++;
+            manualMode = false;
+            activeMovie = null; activePid = 0; movieClock.Reset();
+            overlay.Hide();
+            status.Text = "Legenda manual parada.";
+        }
+
         private void TickMonitor()
         {
             if (scanner == null) return;
-            if (Interlocked.CompareExchange(ref scanInProgress, 1, 0) == 0)
+            if (!manualMode && Interlocked.CompareExchange(ref scanInProgress, 1, 0) == 0)
             {
                 MovieScanner scan = scanner;
                 List<Movie> knownMovies = movies;
