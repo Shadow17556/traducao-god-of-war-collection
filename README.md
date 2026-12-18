@@ -24,6 +24,6 @@ O pacote oficial de vídeos HD não está incluído nem é necessário para prep
 
 ## Revisão
 
-Os timecodes e a sequência dos índices foram verificados nos 73 arquivos (617 cues). As traduções foram revisadas comparando as transcrições em inglês com as versões PT-BR e corrigindo trechos detectados como erro. Seis falas cujo reconhecimento permaneceu corrompido estão marcadas como `[fala inaudível]`; não são traduções confirmadas. Outros 36 vídeos não tiveram fala reconhecível e quatro não permitiram extração do áudio. O bônus de bastidores `BonusRoadtoE3.bk2` foi omitido.
+Os timecodes e a sequência dos índices foram verificados nos 73 arquivos (617 cues). As seis falas que estavam marcadas como inaudíveis foram reprocessadas localmente com Whisper Base, Small e medium.en, em janelas maiores e com comparação das faixas de áudio disponíveis. Todas foram recuperadas; os timecodes dos trechos revistos também foram ajustados. O registro das transcrições e decisões está em `docs/revisao-seis-trechos.md`. Outros 36 vídeos não tiveram fala reconhecível e quatro não permitiram extração do áudio. O bônus de bastidores `BonusRoadtoE3.bk2` foi omitido.
 
 Transcrições automáticas podem errar nomes e palavras em falas sobrepostas ou com música. O pacote não deve ser tratado como transcrição oficial; confira a cena antes de reportar falhas de sincronização ou conteúdo.

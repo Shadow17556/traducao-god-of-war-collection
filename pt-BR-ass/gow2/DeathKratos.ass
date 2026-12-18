@@ -15,18 +15,18 @@ Style: GodOfWar,Arial,46,&H00FFFFFF,&H0000D7FF,&HCC080808,&H66000000,-1,0,0,0,10
 Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
 Dialogue: 0,0:00:02.67,0:00:05.07,GodOfWar,,0,0,0,,Não precisava ser assim, meu filho.
 Dialogue: 0,0:00:06.57,0:00:09.27,GodOfWar,,0,0,0,,Foi você quem escolheu esse caminho.
-Dialogue: 0,0:00:11.17,0:00:13.57,GodOfWar,,0,0,0,,Uma escolha dos deuses.
-Dialogue: 0,0:00:13.87,0:00:17.27,GodOfWar,,0,0,0,,[fala inaudível]
+Dialogue: 0,0:00:11.17,0:00:13.57,GodOfWar,,0,0,0,,A escolha dos deuses é tão inútil...
+Dialogue: 0,0:00:13.87,0:00:17.27,GodOfWar,,0,0,0,,...quanto os próprios deuses.
 Dialogue: 0,0:00:17.47,0:00:22.97,GodOfWar,,0,0,0,,Mesmo agora, enquanto dá seu último suspiro, você continua a me desafiar.
 Dialogue: 0,0:00:24.17,0:00:30.97,GodOfWar,,0,0,0,,Tudo o que você conhece sofrerá por causa do seu sacrilégio, Kratos.
-Dialogue: 0,0:00:31.17,0:00:37.44,GodOfWar,,0,0,0,,[fala inaudível]
+Dialogue: 0,0:00:31.17,0:00:37.44,GodOfWar,,0,0,0,,Você jamais governará o Olimpo.
 Dialogue: 0,0:00:38.04,0:00:40.24,GodOfWar,,0,0,0,,O ciclo termina aqui.
 Dialogue: 0,0:01:11.48,0:01:18.68,GodOfWar,,0,0,0,,Enquanto a vida se esvaía de Kratos, as mãos de Hades surgiram para reclamar sua presa.
-Dialogue: 0,0:01:20.84,0:01:25.44,GodOfWar,,0,0,0,,[fala inaudível]
+Dialogue: 0,0:01:20.84,0:01:25.44,GodOfWar,,0,0,0,,Mas havia muito mais pesando sobre os ombros de Kratos do que ele imaginava.
 Dialogue: 0,0:01:33.23,0:01:40.63,GodOfWar,,0,0,0,,Kratos estava destinado a provocar uma mudança tão profunda que abalaria os próprios pilares do Monte Olimpo.
-Dialogue: 0,0:01:41.33,0:01:57.10,GodOfWar,,0,0,0,,Sua morte era algo que eu não podia permitir.
-Dialogue: 0,0:01:57.10,0:01:58.30,GodOfWar,,0,0,0,,[fala inaudível]
-Dialogue: 0,0:02:40.71,0:03:00.99,GodOfWar,,0,0,0,,[fala inaudível]
+Dialogue: 0,0:01:41.33,0:01:44.50,GodOfWar,,0,0,0,,Sua morte era algo que eu não podia permitir.
+Dialogue: 0,0:01:52.68,0:01:58.30,GodOfWar,,0,0,0,,Ares! Destrua meus inimigos,\Ne minha vida será sua!
+Dialogue: 0,0:02:55.82,0:03:00.70,GodOfWar,,0,0,0,,Sou a Titã Gaia, a mãe da Terra, sempre presente.
 Dialogue: 0,0:03:01.49,0:03:04.99,GodOfWar,,0,0,0,,Vi você se tornar um grande guerreiro,
 Dialogue: 0,0:03:05.29,0:03:08.99,GodOfWar,,0,0,0,,e estive ao seu lado em todos os momentos da sua vida,
 Dialogue: 0,0:03:08.99,0:03:11.99,GodOfWar,,0,0,0,,mas não posso mais apenas observar.
