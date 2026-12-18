@@ -1,0 +1,24 @@
+[Script Info]
+Title: IntroAtropos - PT-BR
+ScriptType: v4.00+
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: GodOfWar,Arial,46,&H00FFFFFF,&H0000D7FF,&HCC080808,&H66000000,-1,0,0,0,100,100,0,0,1,3,1,2,100,100,62,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.94,0:00:11.50,GodOfWar,,0,0,0,,Você não desafia o destino, Kratos. Nós tecemos os acontecimentos da sua vida.
+Dialogue: 0,0:00:13.50,0:00:26.27,GodOfWar,,0,0,0,,E agora sua vida chega ao fim.
+Dialogue: 0,0:00:30.06,0:00:34.06,GodOfWar,,0,0,0,,Nós controlamos seu destino, tolo mortal!
+Dialogue: 0,0:00:34.06,0:00:39.98,GodOfWar,,0,0,0,,Com um golpe, podemos acabar com sua vida!
+Dialogue: 0,0:00:39.98,0:00:52.58,GodOfWar,,0,0,0,,Ou permitir que forje sua própria memória, Kratos.
+Dialogue: 0,0:00:52.58,0:00:57.58,GodOfWar,,0,0,0,,A espada sob seus pés lhe deu a vitória contra Ares.
+Dialogue: 0,0:00:57.58,0:01:03.58,GodOfWar,,0,0,0,,Sem ela, você morreria hoje no lugar de Ares.
+Dialogue: 0,0:01:03.58,0:01:08.58,GodOfWar,,0,0,0,,Podemos mudar seu passado e determinar seu futuro.
+Dialogue: 0,0:01:08.58,0:01:11.58,GodOfWar,,0,0,0,,Esse é o poder das Irmãs do Destino!

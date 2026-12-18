@@ -1,0 +1,34 @@
+[Script Info]
+Title: Semo07 - PT-BR
+ScriptType: v4.00+
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: GodOfWar,Arial,46,&H00FFFFFF,&H0000D7FF,&HCC080808,&H66000000,-1,0,0,0,100,100,0,0,1,3,1,2,100,100,62,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.05,0:00:06.99,GodOfWar,,0,0,0,,O caminho adiante estava claro para Kratos, mas as lembranças voltavam, tão duradouras quanto
+Dialogue: 0,0:00:06.99,0:00:14.95,GodOfWar,,0,0,0,,as lâminas acorrentadas a seus pulsos. Lembranças do que fizera em nome de Ares,
+Dialogue: 0,0:00:14.95,0:00:22.35,GodOfWar,,0,0,0,,de como se tornara servo do deus da guerra: uma fera, privada de sua humanidade,
+Dialogue: 0,0:00:22.35,0:00:30.55,GodOfWar,,0,0,0,,movida apenas pela vontade de matar. Ninguém estava a salvo. Exércitos inteiros caíam diante de Kratos
+Dialogue: 0,0:00:30.55,0:00:37.59,GodOfWar,,0,0,0,,e dos soldados que o seguiam em sua conquista sem fim, tudo em nome de seu mestre.
+Dialogue: 0,0:00:37.59,0:00:41.87,GodOfWar,,0,0,0,,Quem resistia era rapidamente eliminado.
+Dialogue: 0,0:00:41.87,0:00:47.75,GodOfWar,,0,0,0,,Construíram este templo para rezar a Atena! Esta aldeia inteira é uma afronta
+Dialogue: 0,0:00:47.75,0:00:51.55,GodOfWar,,0,0,0,,ao lorde Ares! Queimem esta aldeia até reduzi-la a cinzas!
+Dialogue: 0,0:00:51.55,0:01:07.37,GodOfWar,,0,0,0,,O exército de Kratos era impiedoso, temido no mundo todo por sua brutalidade.
+Dialogue: 0,0:01:07.37,0:01:14.95,GodOfWar,,0,0,0,,Só importava conquistar em nome de Kratos, seu grande líder, que se tornara quase invencível.
+Dialogue: 0,0:01:14.95,0:01:24.03,GodOfWar,,0,0,0,,Ele não temia nada. Mas havia algo proibido naquele templo. Seus instintos diziam que jamais devia cruzar a entrada.
+Dialogue: 0,0:01:24.03,0:01:30.39,GodOfWar,,0,0,0,,Jamais devia entrar.
+Dialogue: 0,0:01:30.39,0:01:37.39,GodOfWar,,0,0,0,,Cuidado, Kratos. Os perigos no templo são maiores do que imagina.
+Dialogue: 0,0:01:37.39,0:01:43.11,GodOfWar,,0,0,0,,Mas o aviso do Oráculo da aldeia não foi ouvido. Sua ambição não seria contida.
+Dialogue: 0,0:01:43.11,0:02:14.88,GodOfWar,,0,0,0,,Todos que se opusessem a ele morreriam. Naquele instante, a glória que tanto apreciava virou horror.
+Dialogue: 0,0:02:14.88,0:02:22.84,GodOfWar,,0,0,0,,A imagem de suas duas últimas vítimas o assombraria por toda a vida. Com aquele ato, Kratos
+Dialogue: 0,0:02:22.84,0:02:32.48,GodOfWar,,0,0,0,,soube que não podia mais servir a seu mestre. Agora, tinha apenas um propósito: a morte de Ares.
+Dialogue: 0,0:02:32.48,0:02:39.68,GodOfWar,,0,0,0,,Ele mataria o deus da guerra.
+Dialogue: 0,0:02:39.68,0:02:41.28,GodOfWar,,0,0,0,,Morra pelo que fez naquela noite.

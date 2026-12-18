@@ -1,0 +1,26 @@
+[Script Info]
+Title: Semo02 - PT-BR
+ScriptType: v4.00+
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: GodOfWar,Arial,46,&H00FFFFFF,&H0000D7FF,&HCC080808,&H66000000,-1,0,0,0,100,100,0,0,1,3,1,2,100,100,62,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:01.01,0:00:26.55,GodOfWar,,0,0,0,,Massacradas como animais, as vítimas jaziam diante dele, lembrando-o de seu próprio passado, do qual jamais poderia escapar.
+Dialogue: 0,0:00:26.55,0:00:41.94,GodOfWar,,0,0,0,,Seu único consolo era o mar: navegava sem parar, de porto em porto, a serviço dos deuses do Olimpo, na esperança de que o livrassem de seu tormento.
+Dialogue: 0,0:00:41.94,0:00:53.91,GodOfWar,,0,0,0,,Por mais vinho que bebesse ou quantas mulheres levasse para sua cama, nada neste mundo podia apagar os horrores
+Dialogue: 0,0:00:53.91,0:00:55.91,GodOfWar,,0,0,0,,que assombravam sua mente.
+Dialogue: 0,0:00:55.91,0:01:13.77,GodOfWar,,0,0,0,,Há dez anos sirvo fielmente aos deuses. Quando me livrarão destes pesadelos?
+Dialogue: 0,0:01:13.77,0:01:26.77,GodOfWar,,0,0,0,,Pedimos uma última tarefa, Kratos. Seu maior desafio o aguarda em Atenas, onde meu irmão Ares já está sitiando a cidade.
+Dialogue: 0,0:01:26.77,0:01:36.77,GodOfWar,,0,0,0,,Atenas está prestes a ser destruída. É vontade de Ares que minha grande cidade caia. Zeus proibiu os deuses de guerrearem entre si.
+Dialogue: 0,0:01:36.77,0:01:44.77,GodOfWar,,0,0,0,,Por isso precisa ser você, Kratos. Só um mortal treinado por um deus tem chance de derrotar Ares.
+Dialogue: 0,0:01:44.77,0:01:50.77,GodOfWar,,0,0,0,,E se eu conseguir? Matar um deus? Como nas visões?
+Dialogue: 0,0:01:50.77,0:02:03.85,GodOfWar,,0,0,0,,Cumpra esta última tarefa e o passado que o consome será perdoado. Tenha fé, Kratos. Os deuses não se esquecem de quem os ajuda.
+Dialogue: 0,0:02:03.85,0:02:19.85,GodOfWar,,0,0,0,,Deixando para trás a carcaça apodrecida da Hidra, Kratos voltou a navegar. Seu maior desafio e a libertação de sua crescente loucura o aguardavam na antiga cidade de Atenas.

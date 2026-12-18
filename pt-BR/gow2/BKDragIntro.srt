@@ -1,0 +1,11 @@
+﻿1
+00:00:00,750 --> 00:00:05,750
+No alto da torre ficam as Irmãs.
+
+2
+00:00:05,750 --> 00:00:09,750
+Elas controlam os fios do destino.
+
+3
+00:00:09,750 --> 00:00:17,750
+Se controlar o seu fio, poderá voltar ao momento em que Zeus o traiu.

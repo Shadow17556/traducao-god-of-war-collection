@@ -1,0 +1,44 @@
+[Script Info]
+Title: Bonus17 - PT-BR
+ScriptType: v4.00+
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: GodOfWar,Arial,46,&H00FFFFFF,&H0000D7FF,&HCC080808,&H66000000,-1,0,0,0,100,100,0,0,1,3,1,2,100,100,62,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:09.01,0:00:13.01,GodOfWar,,0,0,0,,Kratos havia conquistado mais do que jamais sonhara.
+Dialogue: 0,0:00:14.01,0:00:18.01,GodOfWar,,0,0,0,,Mas não se sentia confortável em seu novo trono.
+Dialogue: 0,0:00:18.01,0:00:23.45,GodOfWar,,0,0,0,,Havia um segredo em seu passado que nem ele conhecia.
+Dialogue: 0,0:00:23.45,0:00:28.40,GodOfWar,,0,0,0,,Um segredo que ardia de vontade de descobrir.
+Dialogue: 0,0:00:28.40,0:00:37.80,GodOfWar,,0,0,0,,Nascido fora do casamento, Kratos era filho bastardo de uma mulher rejeitada.
+Dialogue: 0,0:00:37.80,0:00:40.80,GodOfWar,,0,0,0,,Havia rumores sobre quem seria seu pai.
+Dialogue: 0,0:00:41.80,0:00:47.05,GodOfWar,,0,0,0,,Rumores cada vez mais absurdos.
+Dialogue: 0,0:00:47.05,0:00:51.05,GodOfWar,,0,0,0,,Até que a mulher finalmente deixou sua pequena aldeia.
+Dialogue: 0,0:00:51.05,0:00:54.05,GodOfWar,,0,0,0,,Ela jurou começar uma nova vida em Esparta.
+Dialogue: 0,0:00:54.05,0:00:57.05,GodOfWar,,0,0,0,,Kratos nunca saberia a verdade.
+Dialogue: 0,0:00:57.05,0:01:00.05,GodOfWar,,0,0,0,,Nunca saberia quem era seu verdadeiro pai.
+Dialogue: 0,0:01:01.05,0:01:06.05,GodOfWar,,0,0,0,,Mas agora, já adulto, Kratos voltou a Esparta.
+Dialogue: 0,0:01:06.05,0:01:10.05,GodOfWar,,0,0,0,,Decidido a encontrar sua mãe e descobrir a verdade.
+Dialogue: 0,0:01:11.05,0:01:14.05,GodOfWar,,0,0,0,,A mãe de Kratos não viveria por muito mais tempo.
+Dialogue: 0,0:01:15.05,0:01:19.05,GodOfWar,,0,0,0,,Antes que ela morresse, Kratos exigiu que lhe contasse a verdade.
+Dialogue: 0,0:01:19.05,0:01:24.05,GodOfWar,,0,0,0,,Ela sabia o preço que pagaria se revelasse o nome do pai de Kratos.
+Dialogue: 0,0:01:24.05,0:01:29.05,GodOfWar,,0,0,0,,Mas enfim chegara a hora de o filho saber quem era.
+Dialogue: 0,0:01:30.05,0:01:34.05,GodOfWar,,0,0,0,,Não era preciso dizer uma palavra para cumprir a profecia da maldição.
+Dialogue: 0,0:01:34.05,0:01:38.05,GodOfWar,,0,0,0,,Ela se transformou numa fera impiedosa.
+Dialogue: 0,0:01:38.05,0:01:41.05,GodOfWar,,0,0,0,,Uma criatura capaz de destruir até o próprio filho.
+Dialogue: 0,0:01:41.05,0:01:46.97,GodOfWar,,0,0,0,,Deixando de lado os últimos vestígios de afeto por sua mãe,
+Dialogue: 0,0:01:46.97,0:01:49.97,GodOfWar,,0,0,0,,Kratos destruiu a fera em que ela se transformara.
+Dialogue: 0,0:01:49.97,0:01:55.28,GodOfWar,,0,0,0,,Com o último suspiro, ela revelou o nome de seu pai.
+Dialogue: 0,0:01:55.28,0:01:57.28,GodOfWar,,0,0,0,,Kratos não era um simples mortal.
+Dialogue: 0,0:01:57.28,0:01:59.28,GodOfWar,,0,0,0,,Era filho de um deus.
+Dialogue: 0,0:01:59.28,0:02:04.28,GodOfWar,,0,0,0,,Era filho de Zeus, o pai do Olimpo.
+Dialogue: 0,0:02:04.28,0:02:09.28,GodOfWar,,0,0,0,,E, com essa descoberta, veio a certeza de que em breve
+Dialogue: 0,0:02:09.28,0:02:12.28,GodOfWar,,0,0,0,,ele se vingaria de seu pai.
+Dialogue: 0,0:02:12.28,0:02:17.28,GodOfWar,,0,0,0,,Do deus que o abandonara tantos anos antes.

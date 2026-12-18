@@ -1,0 +1,28 @@
+[Script Info]
+Title: GaiaPepTalk - PT-BR
+ScriptType: v4.00+
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: GodOfWar,Arial,46,&H00FFFFFF,&H0000D7FF,&HCC080808,&H66000000,-1,0,0,0,100,100,0,0,1,3,1,2,100,100,62,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:02.00,0:00:45.66,GodOfWar,,0,0,0,,Kratos, você precisa continuar. Há muito em jogo.
+Dialogue: 0,0:00:45.66,0:00:46.66,GodOfWar,,0,0,0,,Não posso defendê-los...
+Dialogue: 0,0:00:46.66,0:00:55.10,GodOfWar,,0,0,0,,A vitória está a seu alcance, Kratos. Mas agarre seu destino e imponha sua vontade.
+Dialogue: 0,0:00:56.10,0:01:01.10,GodOfWar,,0,0,0,,Uma guerra se aproxima, e precisamos que você nos conduza à batalha.
+Dialogue: 0,0:01:01.10,0:01:03.10,GodOfWar,,0,0,0,,Com que propósito?
+Dialogue: 0,0:01:03.10,0:01:05.10,GodOfWar,,0,0,0,,A morte de Zeus.
+Dialogue: 0,0:01:06.10,0:01:10.10,GodOfWar,,0,0,0,,Se desistir, Zeus continuará a atormentá-lo.
+Dialogue: 0,0:01:10.10,0:01:13.10,GodOfWar,,0,0,0,,Ele não descansará enquanto souber que você está vivo.
+Dialogue: 0,0:01:13.10,0:01:20.10,GodOfWar,,0,0,0,,Quando você morrer, Hades, irmão dele, fará sua alma sofrer por toda a eternidade.
+Dialogue: 0,0:01:20.10,0:01:24.10,GodOfWar,,0,0,0,,Você não terá paz até destruí-lo.
+Dialogue: 0,0:01:24.10,0:01:30.10,GodOfWar,,0,0,0,,Leve consigo o fogo que consumiu sua amada Esparta.
+Dialogue: 0,0:01:30.10,0:01:36.10,GodOfWar,,0,0,0,,Deixe que ele alimente sua fúria e acelere seus passos rumo ao destino.
+Dialogue: 0,0:01:36.10,0:01:43.70,GodOfWar,,0,0,0,,É só o começo.

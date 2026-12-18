@@ -1,0 +1,26 @@
+[Script Info]
+Title: p00mp02 - PT-BR
+ScriptType: v4.00+
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: GodOfWar,Arial,46,&H00FFFFFF,&H0000D7FF,&HCC080808,&H66000000,-1,0,0,0,100,100,0,0,1,3,1,2,100,100,62,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:04.46,0:00:09.02,GodOfWar,,0,0,0,,Então acha que consegue conquistar o Templo dos Deuses, é?
+Dialogue: 0,0:00:12.22,0:00:13.74,GodOfWar,,0,0,0,,Ninguém jamais conseguiu, sabia?
+Dialogue: 0,0:00:14.54,0:00:19.66,GodOfWar,,0,0,0,,Mais cedo ou mais tarde, as harpias trarão o que restar de você para eu queimar.
+Dialogue: 0,0:00:22.30,0:00:27.50,GodOfWar,,0,0,0,,Os deuses esconderam a Caixa de Pandora aqui para que nenhum mortal pudesse tomar seu poder.
+Dialogue: 0,0:00:27.66,0:00:31.82,GodOfWar,,0,0,0,,Mesmo assim, ano após ano, abri o portão para mais e mais soldados
+Dialogue: 0,0:00:31.82,0:00:34.86,GodOfWar,,0,0,0,,e empilhei cada vez mais corpos nestas piras.
+Dialogue: 0,0:00:35.58,0:00:38.62,GodOfWar,,0,0,0,,Se eu fosse você, iria embora agora.
+Dialogue: 0,0:00:39.42,0:00:41.82,GodOfWar,,0,0,0,,Mas vejo que está decidido.
+Dialogue: 0,0:00:43.42,0:00:43.98,GodOfWar,,0,0,0,,Muito bem.
+Dialogue: 0,0:00:59.41,0:01:04.13,GodOfWar,,0,0,0,,Que os deuses lhe deem forças para superar os perigos que o aguardam.
+Dialogue: 0,0:01:05.33,0:01:07.01,GodOfWar,,0,0,0,,Boa sorte, espartano.

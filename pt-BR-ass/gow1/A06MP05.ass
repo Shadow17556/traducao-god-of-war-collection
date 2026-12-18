@@ -1,0 +1,22 @@
+[Script Info]
+Title: A06MP05 - PT-BR
+ScriptType: v4.00+
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: GodOfWar,Arial,46,&H00FFFFFF,&H0000D7FF,&HCC080808,&H66000000,-1,0,0,0,100,100,0,0,1,3,1,2,100,100,62,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.24,0:00:08.24,GodOfWar,,0,0,0,,Ah, Kratos. Chegou na hora certa. Acabei de terminar de cavar.
+Dialogue: 0,0:00:08.24,0:00:10.24,GodOfWar,,0,0,0,,Quem é você?
+Dialogue: 0,0:00:10.24,0:00:13.24,GodOfWar,,0,0,0,,Essa é uma pergunta interessante.
+Dialogue: 0,0:00:15.24,0:00:19.24,GodOfWar,,0,0,0,,Mas, por enquanto, você precisa se apressar. Atenas precisa de você.
+Dialogue: 0,0:00:19.24,0:00:20.24,GodOfWar,,0,0,0,,Mas como sabia que eu—
+Dialogue: 0,0:00:20.24,0:00:24.24,GodOfWar,,0,0,0,,Atena não é a única deusa que está de olho em você, espartano.
+Dialogue: 0,0:00:24.24,0:00:31.24,GodOfWar,,0,0,0,,Cumpra sua missão, Kratos, e os deuses perdoarão seus pecados.

@@ -1,0 +1,27 @@
+[Script Info]
+Title: A07MP05 - PT-BR
+ScriptType: v4.00+
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: GodOfWar,Arial,46,&H00FFFFFF,&H0000D7FF,&HCC080808,&H66000000,-1,0,0,0,100,100,0,0,1,3,1,2,100,100,62,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.85,0:00:04.29,GodOfWar,,0,0,0,,Kratos, por favor, leve-nos para casa!
+Dialogue: 0,0:00:04.29,0:00:10.77,GodOfWar,,0,0,0,,Está vendo, deus da guerra? Você as tomou uma vez, mas nunca mais as terá.
+Dialogue: 0,0:00:10.77,0:00:18.69,GodOfWar,,0,0,0,,Você não pode salvá-las, Kratos. Abriu mão delas em sua busca pelo poder supremo.
+Dialogue: 0,0:00:18.69,0:00:23.01,GodOfWar,,0,0,0,,Tudo o que você conquista tem um preço.
+Dialogue: 0,0:00:23.01,0:00:27.09,GodOfWar,,0,0,0,,Esse preço, não. Eu não queria que elas morressem.
+Dialogue: 0,0:00:27.17,0:00:33.25,GodOfWar,,0,0,0,,Nenhum preço é alto demais pelo que lhe ofereci, e você me rejeitou.
+Dialogue: 0,0:00:33.25,0:00:45.87,GodOfWar,,0,0,0,,Ah, deuses! Agora você não terá poder nem magia! Só lhe resta a morte!
+Dialogue: 0,0:00:45.87,0:00:49.87,GodOfWar,,0,0,0,,Ah, não... de novo, não.
+Dialogue: 0,0:00:49.87,0:00:56.80,GodOfWar,,0,0,0,,Você devia ter se juntado a mim, Kratos. Devia ter sido mais forte.
+Dialogue: 0,0:00:56.80,0:01:03.18,GodOfWar,,0,0,0,,Pelos deuses.
+Dialogue: 0,0:01:03.18,0:01:08.30,GodOfWar,,0,0,0,,A batalha ainda não havia terminado. Ao que parecia, os deuses tinham um último presente para Kratos.
+Dialogue: 0,0:01:08.30,0:01:19.62,GodOfWar,,0,0,0,,Ainda tenho aliados no Olimpo, Ares. Veja como sou poderoso!

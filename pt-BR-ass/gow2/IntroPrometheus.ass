@@ -1,0 +1,29 @@
+[Script Info]
+Title: IntroPrometheus - PT-BR
+ScriptType: v4.00+
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: GodOfWar,Arial,46,&H00FFFFFF,&H0000D7FF,&HCC080808,&H66000000,-1,0,0,0,100,100,0,0,1,3,1,2,100,100,62,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:05.30,0:00:12.55,GodOfWar,,0,0,0,,Guerra!
+Dialogue: 0,0:00:12.55,0:00:19.66,GodOfWar,,0,0,0,,Já não caminho ao lado dos deuses.
+Dialogue: 0,0:00:19.66,0:00:22.66,GodOfWar,,0,0,0,,Quem o condenou a esse tormento?
+Dialogue: 0,0:00:22.66,0:00:24.66,GodOfWar,,0,0,0,,Zeus.
+Dialogue: 0,0:00:24.66,0:00:29.66,GodOfWar,,0,0,0,,Meu único crime foi ajudar a humanidade.
+Dialogue: 0,0:00:29.66,0:00:33.66,GodOfWar,,0,0,0,,Quando levei o fogo do Olimpo aos mortais,
+Dialogue: 0,0:00:33.66,0:00:38.66,GodOfWar,,0,0,0,,Zeus considerou isso uma traição.
+Dialogue: 0,0:00:38.66,0:00:42.66,GodOfWar,,0,0,0,,Como punição, ele me tornou mortal
+Dialogue: 0,0:00:42.66,0:00:48.66,GodOfWar,,0,0,0,,e me condenou a ser devorado brutalmente todos os dias
+Dialogue: 0,0:00:48.66,0:00:53.03,GodOfWar,,0,0,0,,por esta ave maldita.
+Dialogue: 0,0:00:53.03,0:00:58.03,GodOfWar,,0,0,0,,Então, ao cair da noite, minhas feridas se curam.
+Dialogue: 0,0:00:58.03,0:01:09.97,GodOfWar,,0,0,0,,Há quanto tempo sofro com esta maldição...
+Dialogue: 0,0:01:09.97,0:01:37.54,GodOfWar,,0,0,0,,Eu realmente não sei.
+Dialogue: 0,0:01:37.54,0:01:42.54,GodOfWar,,0,0,0,,Deuses de Esparta, libertem-me deste tormento.

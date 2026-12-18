@@ -1,0 +1,20 @@
+[Script Info]
+Title: DeathColossus - PT-BR
+ScriptType: v4.00+
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: GodOfWar,Arial,46,&H00FFFFFF,&H0000D7FF,&HCC080808,&H66000000,-1,0,0,0,100,100,0,0,1,3,1,2,100,100,62,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:09.30,0:00:21.68,GodOfWar,,0,0,0,,Estão vendo, deuses do Olimpo? Ainda precisam de mais provas?
+Dialogue: 0,0:00:21.68,0:00:29.52,GodOfWar,,0,0,0,,Ao transferir todo o seu poder divino para a arma, Kratos se tornou mortal, vulnerável aos
+Dialogue: 0,0:00:29.52,0:00:36.92,GodOfWar,,0,0,0,,golpes da morte. Ferido e derrotado, sabia que só teria chance de sobreviver se
+Dialogue: 0,0:00:36.92,0:00:40.08,GodOfWar,,0,0,0,,recuperasse a Lâmina do Olimpo.
+Dialogue: 0,0:00:40.08,0:01:10.30,GodOfWar,,0,0,0,,Diante de seu exército espartano, Kratos se ergueu do chão com dificuldade.

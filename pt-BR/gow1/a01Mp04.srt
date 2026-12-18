@@ -1,0 +1,7 @@
+﻿1
+00:00:00,140 --> 00:00:10,430
+Obrigado! Agradeço aos deuses por você ter voltado para me buscar!
+
+2
+00:00:10,430 --> 00:00:13,430
+Não voltei por você!

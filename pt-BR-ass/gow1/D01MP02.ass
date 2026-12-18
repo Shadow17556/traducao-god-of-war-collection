@@ -1,0 +1,19 @@
+[Script Info]
+Title: D01MP02 - PT-BR
+ScriptType: v4.00+
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: GodOfWar,Arial,46,&H00FFFFFF,&H0000D7FF,&HCC080808,&H66000000,-1,0,0,0,100,100,0,0,1,3,1,2,100,100,62,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:12.53,0:00:17.53,GodOfWar,,0,0,0,,Cronos, o último dos poderosos Titãs, surgiu das areias do deserto.
+Dialogue: 0,0:00:17.53,0:01:06.66,GodOfWar,,0,0,0,,Em suas costas, o templo de Pandora aguardava, imenso e silencioso, pronto para desafiar todos os que buscassem seu tesouro protegido.
+Dialogue: 0,0:01:06.66,0:01:10.66,GodOfWar,,0,0,0,,Por três dias, Kratos escalou as íngremes paredes da montanha.
+Dialogue: 0,0:01:10.66,0:01:20.66,GodOfWar,,0,0,0,,Ele sabia que recuperaria a Caixa de Pandora ou morreria dentro do templo amaldiçoado, sem jamais voltar ao mundo dos homens.

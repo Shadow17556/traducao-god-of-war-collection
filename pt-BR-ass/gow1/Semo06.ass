@@ -1,0 +1,39 @@
+[Script Info]
+Title: Semo06 - PT-BR
+ScriptType: v4.00+
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: GodOfWar,Arial,46,&H00FFFFFF,&H0000D7FF,&HCC080808,&H66000000,-1,0,0,0,100,100,0,0,1,3,1,2,100,100,62,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:07.25,0:00:13.25,GodOfWar,,0,0,0,,Kratos servia aos deuses havia tempo suficiente para saber que a harpia fora enviada como aviso,
+Dialogue: 0,0:00:13.25,0:00:19.25,GodOfWar,,0,0,0,,uma lembrança de seu antigo mestre sobre a escolha que lhe custara tudo.
+Dialogue: 0,0:00:20.25,0:00:25.25,GodOfWar,,0,0,0,,Fazia tanto tempo que quase morrera nas mãos dos bárbaros?
+Dialogue: 0,0:00:25.25,0:00:30.25,GodOfWar,,0,0,0,,Tanto tempo desde que arriscara tudo para salvar a própria vida?
+Dialogue: 0,0:00:30.25,0:00:38.70,GodOfWar,,0,0,0,,O céu se abriu, e o deus da guerra surgiu.
+Dialogue: 0,0:00:38.70,0:00:49.03,GodOfWar,,0,0,0,,Descendo do Olimpo, ele viu em um simples mortal o potencial de um deus.
+Dialogue: 0,0:00:49.03,0:00:58.03,GodOfWar,,0,0,0,,Ares salvaria Kratos e faria dele o guerreiro perfeito, seu servo na Terra.
+Dialogue: 0,0:00:58.03,0:01:01.03,GodOfWar,,0,0,0,,Bastava um simples juramento de lealdade.
+Dialogue: 0,0:01:01.03,0:01:08.03,GodOfWar,,0,0,0,,Minha vida é sua, Ares. A partir de hoje, cumprirei sua vontade.
+Dialogue: 0,0:01:09.03,0:01:11.03,GodOfWar,,0,0,0,,E seu destino foi selado.
+Dialogue: 0,0:01:12.03,0:01:19.03,GodOfWar,,0,0,0,,Como prometera, Ares salvou seu novo discípulo e lhe concedeu o poder de um deus.
+Dialogue: 0,0:01:20.03,0:01:24.03,GodOfWar,,0,0,0,,Destruiu aqueles que massacravam Kratos e seus homens.
+Dialogue: 0,0:01:24.03,0:01:37.30,GodOfWar,,0,0,0,,A espada e o escudo de Gnomir serviriam ao mais novo servo do deus da guerra.
+Dialogue: 0,0:01:37.30,0:01:47.46,GodOfWar,,0,0,0,,As Lâminas do Caos foram forjadas nas profundezas mais abjetas do Hades.
+Dialogue: 0,0:01:48.46,0:01:53.46,GodOfWar,,0,0,0,,Depois de presas, as correntes jamais se soltavam: queimavam e ficavam cravadas na carne,
+Dialogue: 0,0:01:53.46,0:01:58.46,GodOfWar,,0,0,0,,parte do corpo de quem as usava, lembrança permanente do juramento de Kratos.
+Dialogue: 0,0:01:58.46,0:02:08.02,GodOfWar,,0,0,0,,Em troca, poder supremo: a fúria de Ares explodiu dentro dele.
+Dialogue: 0,0:02:08.02,0:02:14.42,GodOfWar,,0,0,0,,Mas logo descobriria o verdadeiro preço desse poder.
+Dialogue: 0,0:02:15.42,0:02:18.42,GodOfWar,,0,0,0,,Um preço alto demais até para Kratos.
+Dialogue: 0,0:02:18.42,0:02:25.62,GodOfWar,,0,0,0,,Fera maldita, sei a quem você serve.
+Dialogue: 0,0:02:25.62,0:02:28.62,GodOfWar,,0,0,0,,Volte para seu mestre.
+Dialogue: 0,0:02:28.62,0:02:32.62,GodOfWar,,0,0,0,,Diga ao deus da guerra que não sou mais dele.
+Dialogue: 0,0:02:32.62,0:02:35.62,GodOfWar,,0,0,0,,Diga que ele não estará seguro enquanto eu caminhar pela Terra.
+Dialogue: 0,0:02:35.62,0:02:44.62,GodOfWar,,0,0,0,,Encontrarei a Caixa de Pandora e o farei tremer e cair diante de mim.

@@ -1,0 +1,24 @@
+[Script Info]
+Title: Semo09 - PT-BR
+ScriptType: v4.00+
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: GodOfWar,Arial,46,&H00FFFFFF,&H0000D7FF,&HCC080808,&H66000000,-1,0,0,0,100,100,0,0,1,3,1,2,100,100,62,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:06.80,GodOfWar,,0,0,0,,Kratos atravessou o Deserto das Almas Perdidas, venceu as armadilhas mortais do Templo de Pandora
+Dialogue: 0,0:00:06.80,0:00:12.56,GodOfWar,,0,0,0,,e escapou do próprio Hades. Restava apenas uma tarefa.
+Dialogue: 0,0:00:12.56,0:00:24.48,GodOfWar,,0,0,0,,Zeus! Agora vê o que seu filho é capaz de fazer? Favoreceu Atena, mas sua cidade está em ruínas diante de mim.
+Dialogue: 0,0:00:24.48,0:00:31.84,GodOfWar,,0,0,0,,E agora até a Caixa de Pandora é minha! Quer que eu a use contra o próprio Olimpo?
+Dialogue: 0,0:00:34.08,0:00:44.64,GodOfWar,,0,0,0,,Kratos, você voltou até do submundo. É só isso que consegue, pai? Envia um mortal destruído
+Dialogue: 0,0:00:44.64,0:01:00.91,GodOfWar,,0,0,0,,para me derrotar, o deus da guerra? Após milênios, a Caixa de Pandora finalmente foi aberta.
+Dialogue: 0,0:01:01.31,0:01:19.36,GodOfWar,,0,0,0,,O poder dos deuses foi libertado. Você continua sendo apenas um mortal, tão fraco quanto no dia em que me implorou para
+Dialogue: 0,0:01:19.36,0:01:26.72,GodOfWar,,0,0,0,,salvar sua vida. Não sou mais o mesmo homem. O monstro que você criou voltou.
+Dialogue: 0,0:01:26.72,0:01:33.52,GodOfWar,,0,0,0,,Você não sabe o que é um verdadeiro monstro, Kratos.

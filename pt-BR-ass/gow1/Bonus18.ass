@@ -1,0 +1,25 @@
+[Script Info]
+Title: Bonus18 - PT-BR
+ScriptType: v4.00+
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: GodOfWar,Arial,46,&H00FFFFFF,&H0000D7FF,&HCC080808,&H66000000,-1,0,0,0,100,100,0,0,1,3,1,2,100,100,62,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:01.90,0:00:05.90,GodOfWar,,0,0,0,,A história da caixa de Pandora permanece até hoje.
+Dialogue: 0,0:00:06.90,0:00:10.90,GodOfWar,,0,0,0,,Depois que a arma foi retirada do templo, a estrutura permaneceu de pé.
+Dialogue: 0,0:00:11.90,0:00:15.90,GodOfWar,,0,0,0,,Cronos, o Titã, viveu mais mil anos, vagando pelo deserto.
+Dialogue: 0,0:00:16.90,0:00:18.90,GodOfWar,,0,0,0,,Isso foi há muito tempo.
+Dialogue: 0,0:00:19.90,0:00:23.90,GodOfWar,,0,0,0,,O templo ficou em silêncio, e a fera que o carregou por tanto tempo morreu.
+Dialogue: 0,0:00:24.90,0:00:26.90,GodOfWar,,0,0,0,,Relíquias de um mundo distante.
+Dialogue: 0,0:00:27.90,0:00:30.90,GodOfWar,,0,0,0,,Mas nem todos os mitos vêm da Antiguidade.
+Dialogue: 0,0:00:33.60,0:00:38.60,GodOfWar,,0,0,0,,Hoje, um grupo de exploradores entrará na estrutura recém-descoberta.
+Dialogue: 0,0:00:39.60,0:00:47.60,GodOfWar,,0,0,0,,E descobrirá que o templo ainda guarda muitos perigos e segredos.
+Dialogue: 0,0:00:48.60,0:00:54.60,GodOfWar,,0,0,0,,Em breve, como em todo grande mito, surgirá um novo herói.

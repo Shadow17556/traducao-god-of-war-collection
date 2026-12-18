@@ -1,0 +1,27 @@
+[Script Info]
+Title: Bonus16 - PT-BR
+ScriptType: v4.00+
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: GodOfWar,Arial,46,&H00FFFFFF,&H0000D7FF,&HCC080808,&H66000000,-1,0,0,0,100,100,0,0,1,3,1,2,100,100,62,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:08.43,0:00:13.43,GodOfWar,,0,0,0,,Quando perguntavam sobre a origem de Kratos, a verdadeira história nunca era conhecida.
+Dialogue: 0,0:00:14.43,0:00:20.43,GodOfWar,,0,0,0,,A verdade é que Kratos, como todos os homens, começou a vida como criança.
+Dialogue: 0,0:00:21.43,0:00:25.43,GodOfWar,,0,0,0,,Mas a infância na antiga Esparta era brutal.
+Dialogue: 0,0:00:25.43,0:00:31.43,GodOfWar,,0,0,0,,As crianças consideradas aptas e fortes eram treinadas para se tornarem guerreiras, defensoras de Esparta.
+Dialogue: 0,0:00:32.43,0:00:37.43,GodOfWar,,0,0,0,,As crianças mais fracas eram enjauladas e enviadas às montanhas para sobreviver por conta própria.
+Dialogue: 0,0:00:37.43,0:00:39.43,GodOfWar,,0,0,0,,Não esperavam que sobrevivessem.
+Dialogue: 0,0:00:39.43,0:00:47.74,GodOfWar,,0,0,0,,Kratos escapou do destino das crianças mais fracas, mas seu irmão não teve a mesma sorte.
+Dialogue: 0,0:00:47.74,0:00:51.74,GodOfWar,,0,0,0,,Os dois, antes inseparáveis, agora estavam sozinhos.
+Dialogue: 0,0:00:52.74,0:00:58.74,GodOfWar,,0,0,0,,Kratos se tornaria uma lenda, mas a história de seu irmão nunca foi contada.
+Dialogue: 0,0:00:58.74,0:01:06.74,GodOfWar,,0,0,0,,Abandonado nas montanhas ainda criança, ele morreu anos depois.
+Dialogue: 0,0:01:06.74,0:01:11.74,GodOfWar,,0,0,0,,Ao atingir a idade adulta no submundo, tinha um único desejo.
+Dialogue: 0,0:01:11.74,0:01:16.74,GodOfWar,,0,0,0,,Vingar-se do irmão que o abandonara tantos anos antes.

@@ -1,0 +1,33 @@
+[Script Info]
+Title: IsleKickDoor - PT-BR
+ScriptType: v4.00+
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: GodOfWar,Arial,46,&H00FFFFFF,&H0000D7FF,&HCC080808,&H66000000,-1,0,0,0,100,100,0,0,1,3,1,2,100,100,62,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:02.00,GodOfWar,,0,0,0,,Por que está me ajudando, Gaia?
+Dialogue: 0,0:00:02.40,0:00:05.40,GodOfWar,,0,0,0,,Zeus precisa ser detido, Kratos.
+Dialogue: 0,0:00:05.60,0:00:08.60,GodOfWar,,0,0,0,,Essa história de vingança já foi contada antes.
+Dialogue: 0,0:00:09.20,0:00:12.20,GodOfWar,,0,0,0,,Você conhece o poderoso Titã Cronos.
+Dialogue: 0,0:00:12.40,0:00:15.80,GodOfWar,,0,0,0,,Cronos temia tanto a profecia do Oráculo
+Dialogue: 0,0:00:16.20,0:00:18.60,GodOfWar,,0,0,0,,que seus próprios filhos se voltariam contra ele,
+Dialogue: 0,0:00:19.20,0:00:23.20,GodOfWar,,0,0,0,,que decidiu aprisioná-los todos dentro do próprio ventre.
+Dialogue: 0,0:00:23.60,0:00:28.00,GodOfWar,,0,0,0,,Reia assistiu, impotente, enquanto seus filhos eram devorados, um por um.
+Dialogue: 0,0:00:29.00,0:00:33.00,GodOfWar,,0,0,0,,Mas, quando chegou a vez do último filho,
+Dialogue: 0,0:00:33.20,0:00:36.20,GodOfWar,,0,0,0,,ela não suportou perder mais um,
+Dialogue: 0,0:00:36.40,0:00:39.40,GodOfWar,,0,0,0,,e tramou um plano para salvar o bebê Zeus.
+Dialogue: 0,0:00:46.85,0:00:50.85,GodOfWar,,0,0,0,,Reia ordenou à águia que levasse seu filho para longe.
+Dialogue: 0,0:00:51.05,0:00:56.05,GodOfWar,,0,0,0,,Ele foi levado a uma ilha, distante dos olhos vigilantes de Cronos,
+Dialogue: 0,0:00:56.25,0:02:00.80,GodOfWar,,0,0,0,,e ali cresceu, decidido a libertar os irmãos e as irmãs de Cronos.
+Dialogue: 0,0:02:00.80,0:02:06.80,GodOfWar,,0,0,0,,Mas meu tolo gesto de compaixão assombraria os Titãs para sempre.
+Dialogue: 0,0:02:07.80,0:02:13.80,GodOfWar,,0,0,0,,Ao poupar Zeus, permitimos que ele voltasse com sede de vingança.
+Dialogue: 0,0:02:14.80,0:02:18.80,GodOfWar,,0,0,0,,Ele traiu todos os Titãs por causa dos pecados de um só:
+Dialogue: 0,0:02:19.80,0:02:21.80,GodOfWar,,0,0,0,,os pecados de seu pai.
