@@ -37,7 +37,7 @@ namespace GowLegendas
     internal sealed class Movie
     {
         public string Path;
-        public string Label;
+        public string Label { get; set; }
         public List<SubtitleLine> Lines;
         public int ProcessId;
     }
@@ -341,18 +341,19 @@ namespace GowLegendas
             float panelHeight = Math.Max(em * 1.8f, measuredHeight + 26 * scale);
             float y = ClientSize.Height - panelHeight - 48 * scale;
             RectangleF panel = new RectangleF(x, y, panelWidth, panelHeight);
-            using (GraphicsPath bg = RoundedRect(panel, 16 * scale))
-            using (SolidBrush shade = new SolidBrush(Color.FromArgb(155, 8, 8, 12)))
-            using (Pen accent = new Pen(Color.FromArgb(165, 213, 173, 93), 1.5f * scale))
+            g.SmoothingMode = SmoothingMode.None;
+            using (SolidBrush shade = new SolidBrush(Color.FromArgb(255, 10, 10, 14)))
+            using (Pen accent = new Pen(Color.FromArgb(255, 213, 173, 93), 1.5f * scale))
             {
-                g.FillPath(shade, bg);
-                g.DrawPath(accent, bg);
+                g.FillRectangle(shade, panel);
+                g.DrawRectangle(accent, panel.X, panel.Y, panel.Width, panel.Height);
             }
+            g.SmoothingMode = SmoothingMode.AntiAlias;
             RectangleF textBox = new RectangleF(x + 24 * scale, y + 8 * scale, panelWidth - 48 * scale, panelHeight - 16 * scale);
             using (FontFamily family = new FontFamily("Arial"))
             using (GraphicsPath textPath = new GraphicsPath())
             using (StringFormat format = new StringFormat())
-            using (Pen outline = new Pen(Color.FromArgb(245, 0, 0, 0), 4.5f * scale))
+            using (Pen outline = new Pen(Color.FromArgb(255, 0, 0, 0), 4.5f * scale))
             using (SolidBrush white = new SolidBrush(Color.FromArgb(255, 255, 255, 248)))
             {
                 format.Alignment = StringAlignment.Center;
@@ -365,17 +366,6 @@ namespace GowLegendas
             }
         }
 
-        private static GraphicsPath RoundedRect(RectangleF r, float radius)
-        {
-            float d = radius * 2;
-            var p = new GraphicsPath();
-            p.AddArc(r.X, r.Y, d, d, 180, 90);
-            p.AddArc(r.Right - d, r.Y, d, d, 270, 90);
-            p.AddArc(r.Right - d, r.Bottom - d, d, d, 0, 90);
-            p.AddArc(r.X, r.Bottom - d, d, d, 90, 90);
-            p.CloseFigure();
-            return p;
-        }
     }
 
     internal sealed class MainForm : Form
